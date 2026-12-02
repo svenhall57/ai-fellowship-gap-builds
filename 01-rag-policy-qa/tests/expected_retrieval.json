@@ -1,0 +1,18 @@
+{
+  "_how_scoring_works": "Each question lists groups. A retrieval HIT means every group has at least one matching label in the top-k results. A label matches if it equals the expected label or is a sub-paragraph of it (e.g. expected 'HPR-CM-001 §5.1' matches 'HPR-CM-001 §5.1' and '42 CFR 482.13(e)(8)(i)' matches '42 CFR 482.13(e)(8)(i)(A)'). Out-of-corpus questions have no groups and are excluded from hit rate (decision: hit rate out of 12).",
+  "1":  [["HPR-CM-001 §5.2", "42 CFR 482.43(d)(1)"]],
+  "2":  [],
+  "3":  [["HPR-CM-001 §7.1"]],
+  "4":  [["HPR-NUR-014 §2.2"], ["HPR-NUR-022 §3.3"]],
+  "5":  [["HPR-IC-003 §2.2"]],
+  "6":  [["42 CFR 482.24(c)(4)(viii)"]],
+  "7":  [["HPR-CM-001 §4.3.2"], ["HPR-CM-001 §3"]],
+  "8":  [],
+  "9":  [["HPR-NUR-014 §5.1"]],
+  "10": [["HPR-CM-001 §7.2.3"], ["HPR-CM-002 §4.3"]],
+  "11": [["42 CFR 482.43(a)(1)"]],
+  "12": [["HPR-NUR-022 §4.4", "42 CFR 482.13(e)(8)(i)"]],
+  "13": [],
+  "14": [["HPR-NUR-022 §8"]],
+  "15": [["HPR-QM-005 §3.1", "HPR-QM-005 §3.4"]]
+}
