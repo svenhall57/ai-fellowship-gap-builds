@@ -1,0 +1,36 @@
+{
+  "manifest_version": "0.3",
+  "name": "hpr-stays",
+  "display_name": "HPR Stays (fictional data)",
+  "version": "0.1.0",
+  "description": "Two read-only tools over a FICTIONAL Harbor Point hospital stay file: ALOS calculator and stay lookup. Fellowship gap build 2.",
+  "author": {
+    "name": "Steve Hall"
+  },
+  "server": {
+    "type": "python",
+    "entry_point": "server/hpr_stays_server.py",
+    "mcp_config": {
+      "command": "C:/YA/AI Training/Outskill Learning Portal/3Day Outskill Class/Progress/hpr_mcp/.venv/Scripts/python.exe",
+      "args": [
+        "${__dirname}/server/hpr_stays_server.py"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "calculate_alos",
+      "description": "Average length of stay from the fictional stay file, optionally for one unit. Read-only."
+    },
+    {
+      "name": "lookup_stay",
+      "description": "One fictional stay by its ID (HPR-S001 format). Read-only."
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "win32"
+    ]
+  },
+  "license": "MIT"
+}
